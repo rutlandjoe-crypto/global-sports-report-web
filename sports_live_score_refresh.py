@@ -33,6 +33,8 @@ def current_editorial_stories(
     desk_id: str,
     now: datetime,
     recency_hours: int,
+    *,
+    keep_score_cards: bool = False,
 ) -> list[dict]:
     """Remove expired supporting stories before a live-score publication."""
     current: list[dict] = []
@@ -40,7 +42,7 @@ def current_editorial_stories(
     future_limit = now + timedelta(minutes=5)
 
     for story in stories:
-        if str(story.get("id", "")).startswith(f"score:{desk_id}:"):
+        if not keep_score_cards and str(story.get("id", "")).startswith(f"score:{desk_id}:"):
             continue
 
         published = parse_datetime(story.get("published_at"))
@@ -130,14 +132,12 @@ def refresh_live_scores(
         ]
         refreshed.append(desk_id)
 
-    # Desks without a scoreboard provider (currently Fantasy) do not enter the
-    # loop above. Prune their expired editorial cards too, otherwise one stale
-    # card can fail whole-payload validation and block every live-score update.
+    # A configured but unavailable provider also skips the refresh above.
+    # Expire old cards without treating cached scores as newly verified.
     for desk_config in config["desks"]:
-        if desk_config.get("data_providers", {}).get("scores"):
-            continue
-
         desk_id = desk_config["id"]
+        if desk_id in refreshed:
+            continue
         desk = payload.get("desks", {}).get(desk_id)
         if not isinstance(desk, dict):
             continue
@@ -148,6 +148,7 @@ def refresh_live_scores(
             desk_id,
             now,
             config["defaults"]["recency_hours"],
+            keep_score_cards=bool(desk_config.get("data_providers", {}).get("scores")),
         )
         if _stable_hash(old_stories) == _stable_hash(stories):
             continue

@@ -52,6 +52,11 @@ def test_live_refresh_prunes_stale_story_from_desk_without_score_provider(monkey
                 "providers": {},
                 "diagnostics": {},
             },
+            "mlb": {
+                "stories": [stale, dict(fresh, id="score:mlb:1")],
+                "data": {},
+                "data_verified_at": {"scores": fresh["published_at"]},
+            },
             "fantasy": {
                 "stories": [fresh, stale],
                 "data": {},
@@ -69,13 +74,14 @@ def test_live_refresh_prunes_stale_story_from_desk_without_score_provider(monkey
         },
         "desks": [
             {"id": "nfl", "data_providers": {"scores": "https://example.test/scores"}},
+            {"id": "mlb", "data_providers": {"scores": "https://example.test/mlb"}},
             {"id": "fantasy", "data_providers": {}},
         ],
     }
 
     monkeypatch.setattr(
         "sports_live_score_refresh.fetch_desk_data",
-        lambda *_: ({"scores": [], "schedule": []}, [], {"scores": True}),
+        lambda desk, *_: ({"scores": [], "schedule": []}, [], {"scores": desk["id"] != "mlb"}),
     )
     monkeypatch.setattr("sports_live_score_refresh.game_status_stories", lambda *_: [])
     monkeypatch.setattr("sports_live_score_refresh.deduplicate_stories", lambda stories, *_: stories)
@@ -87,6 +93,10 @@ def test_live_refresh_prunes_stale_story_from_desk_without_score_provider(monkey
     result, refreshed = refresh_live_scores(payload, config, now=now)
 
     assert refreshed == ["nfl"]
+    mlb = result["desks"]["mlb"]
+    assert [story["id"] for story in mlb["stories"]] == ["score:mlb:1"]
+    assert mlb["data_verified_at"]["scores"] == fresh["published_at"]
+    assert mlb["diagnostics"]["stale_story_cleanup_at"] == now.isoformat()
     assert [story["id"] for story in result["desks"]["fantasy"]["stories"]] == [
         "fresh-fantasy-story"
     ]
