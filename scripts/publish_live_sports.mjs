@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import { createHash } from "node:crypto";
+import { verifyPublication } from "./verify_sports_publication.mjs";
 import { put } from "@vercel/blob";
 
 if (!process.env.BLOB_READ_WRITE_TOKEN) {
@@ -45,37 +46,13 @@ for (const payload of prepared) {
   const uploaded = await put(payload.pathname, payload.body, {
     access: "public",
     allowOverwrite: true,
+    cacheControlMaxAge: 60,
     addRandomSuffix: false,
     contentType: "application/json",
     token: process.env.BLOB_READ_WRITE_TOKEN,
   });
 
-  let verified = false;
-  let lastStatus = "no response";
-  for (let attempt = 1; attempt <= 6; attempt += 1) {
-    const response = await fetch(
-      `${uploaded.url}?verify=${publicationRunId}-${attempt}`,
-      { cache: "no-store" },
-    );
-    lastStatus = `HTTP ${response.status}`;
-    if (response.ok) {
-      const received = Buffer.from(await response.arrayBuffer());
-      const receivedHash = createHash("sha256").update(received).digest("hex");
-      if (receivedHash === payload.sha256) {
-        verified = true;
-        break;
-      }
-      lastStatus = `${lastStatus}, SHA-256 ${receivedHash}`;
-    }
-    if (attempt < 6) {
-      await new Promise((resolve) => setTimeout(resolve, attempt * 1_000));
-    }
-  }
-  if (!verified) {
-    throw new Error(
-      `Uploaded ${payload.pathname} did not become readable after verification retries (${lastStatus}).`,
-    );
-  }
+  await verifyPublication(uploaded.url, payload, publicationRunId);
 
   console.log(
     `Published and verified ${payload.pathname}; timestamp=${payload.parsed[payload.timestamp]}; run=${publicationRunId}`,
