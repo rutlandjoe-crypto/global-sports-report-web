@@ -4,15 +4,15 @@
   "key_storylines": [
     "MLB context: MLB coverage should separate final scores, live games, upcoming matchups and analytics notes so journalists can scan the card quickly without blob text.",
     "NBA context: - With scheduled games still on the board, matchup context, team records, and late-season positioning offer the clearest entry points for pregame coverage.",
-    "NHL context: This NHL matchup matters because the schedule can create pressure before the first whistle or first pitch. The key is whether recent form, rest, and matchup style point in the same direction.",
+    "NHL context: This NHL result matters beyond the score because it offers a read on goaltending form. The next layer for reporters is whether the performance reflects a sustainable trend or a one-game correction.",
     "NFL context: This NFL matchup matters because the schedule can create pressure before the first whistle or first pitch. The key is whether recent form, rest, and matchup style point in the same direction.",
     "College Football context: This College Football matchup matters because the schedule can create pressure before the first whistle or first pitch. The key is whether recent form, rest, and matchup style point in the same direction.",
     "Soccer context: This Soccer matchup matters because the schedule can create pressure before the first whistle or first pitch. The key is whether recent form, rest, and matchup style point in the same direction."
   ],
   "snapshot": "MLB coverage should separate final scores, live games, upcoming matchups and analytics notes so journalists can scan the card quickly without blob text.",
-  "generated_at": "2026-12-30 04:52:14 PM ET",
-  "updated_at": "2026-12-30 04:52:14 PM ET",
-  "published_at": "2026-12-30 04:52:14 PM ET",
+  "generated_at": "2026-12-30 09:22:03 PM ET",
+  "updated_at": "2026-12-30 09:22:03 PM ET",
+  "published_at": "2026-12-30 09:22:03 PM ET",
   "disclaimer": "This report is an automated summary intended to support, not replace, human sports journalism.",
   "x_handle": "@GlobalSportsRp",
   "substack_url": "https://globalsportsreport.substack.com/",
@@ -20,13 +20,13 @@
     "mlb": {
       "title": "GLOBAL SPORTS REPORT - MLB",
       "source_file": "mlb_report.txt",
-      "updated_at": "2026-12-30 04:51:41 PM ET",
-      "content": "GLOBAL SPORTS REPORT - MLB UPDATED: 2026-12-30 04:51:41 PM ET HEADLINE MLB Schedule Quiet as Global Sports Report Monitors Next Update Window SNAPSHOT MLB update: No active scoreboard items were available from the public feed at generation time. KEY STORYLINES - No MLB games were available from the public scoreboard feed at generation time. FINAL SCORES - No final scores available yet. TODAY LIVE - No live MLB games at generation time. TODAY SCHEDULE - No upcoming MLB games found for today. STATCAST WATCH - MLB ADVANCED REPORT | 2026-04-24 - - Framber Valdez is set to start for Detroit Tigers versus Cincinnati Reds at 6:40 PM ET, and his recent Statcast sample covers 446 pitches, giving this matchup a measurable pitching signal to watch. - - Andrew Abbott is set to start for Cincinnati Reds versus Detroit Tigers at 6:40 PM ET, and his recent Statcast sample covers 430 pitches, giving this matchup a measurable pitching signal to watch. - - Brayan Bello gets the ball for Boston Red Sox against Baltimore Orioles at 7:05 PM ET and has produced a 31.7% whiff rate on swings, making him one of the stronger Statcast pitching signals on tonight's board. - MATCHUP FLAGS - - Detroit Tigers at Cincinnati Reds (6:40 PM ET) features a listed starters matchup of Framber Valdez vs. Andrew Abbott, giving the game a strong pregame pitching frame. - - Boston Red Sox at Baltimore Orioles (7:05 PM ET) draws attention with Brayan Bello lined up against Brandon Young, making starting pitching the clearest early storyline. - - Cleveland Guardians at Toronto Blue Jays (7:07 PM ET) stands out behind a probable starters matchup of Gavin Williams and Max Scherzer. WHY IT MATTERS MLB coverage should separate final scores, live games, upcoming matchups and analytics notes so journalists can scan the card quickly without blob text. SOURCE NOTE ESPN public scoreboard feed with local advanced-note fallback. Sportradar token detection is included for authenticated integrations.",
+      "updated_at": "2026-12-30 09:21:30 PM ET",
+      "content": "GLOBAL SPORTS REPORT - MLB UPDATED: 2026-12-30 09:21:30 PM ET HEADLINE MLB Schedule Quiet as Global Sports Report Monitors Next Update Window SNAPSHOT MLB update: No active scoreboard items were available from the public feed at generation time. KEY STORYLINES - No MLB games were available from the public scoreboard feed at generation time. FINAL SCORES - No final scores available yet. TODAY LIVE - No live MLB games at generation time. TODAY SCHEDULE - No upcoming MLB games found for today. STATCAST WATCH - MLB ADVANCED REPORT | 2026-04-24 - - Framber Valdez is set to start for Detroit Tigers versus Cincinnati Reds at 6:40 PM ET, and his recent Statcast sample covers 446 pitches, giving this matchup a measurable pitching signal to watch. - - Andrew Abbott is set to start for Cincinnati Reds versus Detroit Tigers at 6:40 PM ET, and his recent Statcast sample covers 430 pitches, giving this matchup a measurable pitching signal to watch. - - Brayan Bello gets the ball for Boston Red Sox against Baltimore Orioles at 7:05 PM ET and has produced a 31.7% whiff rate on swings, making him one of the stronger Statcast pitching signals on tonight's board. - MATCHUP FLAGS - - Detroit Tigers at Cincinnati Reds (6:40 PM ET) features a listed starters matchup of Framber Valdez vs. Andrew Abbott, giving the game a strong pregame pitching frame. - - Boston Red Sox at Baltimore Orioles (7:05 PM ET) draws attention with Brayan Bello lined up against Brandon Young, making starting pitching the clearest early storyline. - - Cleveland Guardians at Toronto Blue Jays (7:07 PM ET) stands out behind a probable starters matchup of Gavin Williams and Max Scherzer. WHY IT MATTERS MLB coverage should separate final scores, live games, upcoming matchups and analytics notes so journalists can scan the card quickly without blob text. SOURCE NOTE ESPN public scoreboard feed with local advanced-note fallback. Sportradar token detection is included for authenticated integrations.",
       "editorial_brain_version": "sports-editorial-brain-v3",
       "advanced": {
         "title": "MLB ADVANCED REPORT | 2026-12-30",
         "source_file": "mlb_advanced_report.txt",
-        "updated_at": "2026-12-30 04:52:14 PM ET",
+        "updated_at": "2026-12-30 09:22:03 PM ET",
         "sections": {
           "statcast_watch": [
             "- No probable - pitcher signals were available during this report window."
@@ -44,7 +44,7 @@
       "headline": "GLOBAL SPORTS REPORT - MLB",
       "key_data": [
         "League: MLB",
-        "Teams: Reds, Tigers, Blue Jays, Guardians",
+        "Teams: Orioles, Reds, Guardians, Blue Jays",
         "Score / status: Final",
         "Game time / date: 2026-12-30",
         "Players / people: Schedule Quiet, Global Sports Report, Monitors Next Update, Framber Valdez",
@@ -58,15 +58,15 @@
       ]
     },
     "nba": {
-      "title": "New Orleans Pelicans-Pistons Sets Up Next NBA Read",
+      "title": "Houston Rockets-Warriors Sets Up Next NBA Read",
       "source_file": "nba_report.txt",
-      "updated_at": "2026-12-30 04:51:42 PM ET",
-      "content": "NBA PRO REPORT | 2026-12-30 HEADLINE New Orleans Pelicans-Pistons Sets Up Next NBA Read SNAPSHOT The NBA slate currently shows 6 upcoming games. KEY DATA POINTS - The NBA board features 6 total games in this report window. - 6 games remain ahead on the schedule, keeping the editorial focus on matchup framing and board positioning. - New Orleans Pelicans enters at 8-26, while Detroit Pistons comes in at 19-13. - Washington Wizards enters at 12-21, while Toronto Raptors comes in at 13-19. - ESPN's base NBA scoreboard feed was used for this report window after the dated endpoint rejected the requested date. WHY IT MATTERS - With scheduled games still on the board, matchup context, team records, and late-season positioning offer the clearest entry points for pregame coverage. STORY ANGLES - Philadelphia 76 ers at Phoenix Suns (9:00 PM ET) stands out as one of the stronger board matchups by record profile. - Houston Rockets at Golden State Warriors (10:00 PM ET) stands out as one of the stronger board matchups by record profile. - Where the board mixes finals, live action, and upcoming games, the strongest NBA coverage can shift quickly from recap writing to real-time reaction and then back to pregame framing. - Late-day NBA windows are especially useful for newsletters, aggregation, and digital desk planning because lineup news and seeding context can quickly change story value. FINAL SCORES No final scores were available during this report window. LIVE No live games were available during this report window. UPCOMING New Orleans Pelicans at Detroit Pistons - 7:00 PM ET. Washington Wizards at Toronto Raptors - 7:30 PM ET. Boston Celtics at Chicago Bulls - 8:00 PM ET. Philadelphia 76ers at Phoenix Suns - 9:00 PM ET. New York Knicks at Utah Jazz - 9:00 PM ET. Houston Rockets at Golden State Warriors - 10:00 PM ET. This report is an automated summary intended to support, not replace, human sports journalism. Generated: 2026-12-30 04:51:42 PM ET",
+      "updated_at": "2026-12-30 09:21:31 PM ET",
+      "content": "NBA PRO REPORT | 2026-12-30 HEADLINE Houston Rockets-Warriors Sets Up Next NBA Read SNAPSHOT The NBA slate currently shows 5 live, 1 upcoming games. KEY DATA POINTS - The NBA board features 6 total games in this report window. - 1 games remain ahead on the schedule, keeping the editorial focus on matchup framing and board positioning. - 5 games are live, shifting part of the coverage window toward pace, leverage possessions, and closing stretches. - Houston Rockets enters at 22-10, while Golden State Warriors comes in at 16-17. - ESPN's base NBA scoreboard feed was used for this report window after the dated endpoint rejected the requested date. WHY IT MATTERS - With scheduled games still on the board, matchup context, team records, and late-season positioning offer the clearest entry points for pregame coverage. - Live NBA action increases the value of game-flow framing, especially around pace swings, fourth-quarter leverage, and rotation pressure. STORY ANGLES - Houston Rockets at Golden State Warriors (10:00 PM ET) stands out as one of the stronger board matchups by record profile. - Where the board mixes finals, live action, and upcoming games, the strongest NBA coverage can shift quickly from recap writing to real-time reaction and then back to pregame framing. - Late-day NBA windows are especially useful for newsletters, aggregation, and digital desk planning because lineup news and seeding context can quickly change story value. FINAL SCORES No final scores were available during this report window. LIVE New Orleans Pelicans 80, Detroit Pistons 100 - 6:35 - 4th Quarter. Washington Wizards 68, Toronto Raptors 83 - 5:53 - 3rd Quarter. Boston Celtics 57, Chicago Bulls 51 - Halftime. Philadelphia 76ers 8, Phoenix Suns 14 - 7:04 - 1st Quarter. New York Knicks 22, Utah Jazz 10 - 7:33 - 1st Quarter. UPCOMING Houston Rockets at Golden State Warriors - 10:00 PM ET. This report is an automated summary intended to support, not replace, human sports journalism. Generated: 2026-12-30 09:21:31 PM ET",
       "editorial_brain_version": "sports-editorial-brain-v3",
       "advanced": {
         "title": "NBA ADVANCED REPORT | 2026-12-30",
         "source_file": "nba_advanced_report.txt",
-        "updated_at": "2026-12-30 04:52:14 PM ET",
+        "updated_at": "2026-12-30 09:22:03 PM ET",
         "sections": {
           "headline": [
             "The NBA advanced analytics layer did not return usable game or league data in this report window."
@@ -87,55 +87,55 @@
         }
       },
       "key": "nba",
-      "headline": "New Orleans Pelicans-Pistons Sets Up Next NBA Read",
+      "headline": "Houston Rockets-Warriors Sets Up Next NBA Read",
       "key_data": [
         "League: NBA",
-        "Teams: Celtics, Warriors, Suns, Pistons",
-        "Score / status: Upcoming",
+        "Teams: Pistons, Knicks, Warriors, Suns",
+        "Score / status: Live",
         "Game time / date: 2026-12-30",
-        "Players / people: New Orleans Pelicans, Pistons Sets Up, Detroit Pistons, Washington Wizards",
+        "Players / people: Houston Rockets, Warriors Sets Up, Golden State Warriors, New Orleans Pelicans",
         "Injury / status note: availability or probable-starter context is part of the coverage"
       ],
       "why_it_matters": [
-        "The New Orleans Pelicans development carries race, seeding or table context documented in the source report."
+        "The Houston Rockets development carries race, seeding or table context documented in the source report."
       ],
       "what_to_watch": [
-        "Watch the next verified New Orleans Pelicans result and updated standings before extending the race conclusion."
+        "Watch the next verified Houston Rockets result and updated standings before extending the race conclusion."
       ]
     },
     "nhl": {
-      "title": "Sabres-Panthers Sets Up Next NHL Read",
+      "title": "Islanders Edge Capitals",
       "source_file": "nhl_report.txt",
-      "updated_at": "2026-12-30 04:52:12 PM ET",
-      "content": "NHL REPORT | 2026-12-30 SNAPSHOT The NHL slate currently shows 0 final, 1 live, and 4 upcoming games. FINAL SCORES No final scores were available during this report window. LIVE - Washington Capitals 0, New York Islanders 0 - End of 1 st. UPCOMING - Buffalo Sabres at Florida Panthers - 12/30 - 7:00 PM EST. Buffalo Sabres enters at 20-14-5, while Florida Panthers comes in at 23-11-5. - Edmonton Oilers at Boston Bruins - 12/30 - 7:30 PM EST. Edmonton Oilers enters at 28-9-4, while Boston Bruins comes in at 21-17-1. - Seattle Kraken at Vancouver Canucks - 12/30 - 9:30 PM EST. Seattle Kraken enters at 16-14-7, while Vancouver Canucks comes in at 8-31-2. - Toronto Maple Leafs at Los Angeles Kings - 12/30 - 10:00 PM EST. Toronto Maple Leafs enters at 13-21-7, while Los Angeles Kings comes in at 17-17-3. This report is an automated summary intended to support, not replace, human sports journalism. Generated: 2026-12-30 04:52:12 PM ET HEADLINE Sabres-Panthers Sets Up Next NHL Read WHY IT MATTERS This NHL matchup matters because the schedule can create pressure before the first whistle or first pitch. The key is whether recent form, rest, and matchup style point in the same direction. WATCH LIST Watch whether the forecheck keeps creating pressure; that detail may become the next meaningful NHL storyline if the trend continues.",
+      "updated_at": "2026-12-30 09:22:01 PM ET",
+      "content": "NHL REPORT | 2026-12-30 SNAPSHOT The NHL slate currently shows 1 final, 2 live, and 2 upcoming games. FINAL SCORES - New York Islanders beat Washington Capitals, 2-4. LIVE - Buffalo Sabres 3, Florida Panthers 3 - 10:02 - 3 rd. - Edmonton Oilers 2, Boston Bruins 1 - 0:47 - 2 nd. UPCOMING - Seattle Kraken at Vancouver Canucks - 12/30 - 9:30 PM EST. Seattle Kraken enters at 16-14-7, while Vancouver Canucks comes in at 8-31-2. - Toronto Maple Leafs at Los Angeles Kings - 12/30 - 10:00 PM EST. Toronto Maple Leafs enters at 13-21-7, while Los Angeles Kings comes in at 17-17-3. This report is an automated summary intended to support, not replace, human sports journalism. Generated: 2026-12-30 09:22:01 PM ET HEADLINE Islanders Edge Capitals WHY IT MATTERS This NHL result matters beyond the score because it offers a read on goaltending form. The next layer for reporters is whether the performance reflects a sustainable trend or a one-game correction. WATCH LIST Watch whether the goaltending trend holds; that detail may become the next meaningful NHL storyline if the trend continues.",
       "editorial_brain_version": "sports-editorial-brain-v3",
       "key": "nhl",
-      "headline": "Sabres-Panthers Sets Up Next NHL Read",
+      "headline": "Islanders Edge Capitals",
       "key_data": [
         "League: NHL",
-        "Teams: Islanders, Kings, Kraken, Maple Leafs",
-        "Score / status: Final",
+        "Teams: Panthers, Capitals, Kraken, Kings",
+        "Score / status: New York Islanders beat Washington Capitals, 2-4",
         "Game time / date: 2026-12-30",
-        "Players / people: Panthers Sets Up, Washington Capitals, New York Islanders, Buffalo Sabres",
+        "Players / people: Islanders Edge Capitals, New York Islanders, Washington Capitals, Buffalo Sabres",
         "Source: nhl_report.txt"
       ],
       "why_it_matters": [
-        "The verified Panthers Sets Up result provides current performance and competition context for the next matchup."
+        "The verified Islanders Edge Capitals result provides current performance and competition context for the next matchup."
       ],
       "what_to_watch": [
-        "Watch the cited source for the next confirmed Panthers Sets Up development and documented competitive consequence."
+        "Watch the cited source for the next confirmed Islanders Edge Capitals development and documented competitive consequence."
       ]
     },
     "nfl": {
       "title": "NFL Schedule Quiet After Draft Weekend",
       "source_file": "nfl_report.txt",
-      "updated_at": "2026-12-30 04:52:12 PM ET",
-      "content": "NFL REPORT | 2026-12-30 SNAPSHOT The NFL slate currently shows 0 final, 0 live, and 0 upcoming games. FINAL SCORES No final scores were available during this report window. LIVE No live games were available during this report window. UPCOMING No upcoming games were available during this report window. This report is an automated summary intended to support, not replace, human sports journalism. Generated: 2026-12-30 04:52:12 PM ET HEADLINE NFL Schedule Quiet After Draft Weekend WHY IT MATTERS This NFL matchup matters because the schedule can create pressure before the first whistle or first pitch. The key is whether recent form, rest, and matchup style point in the same direction. WATCH LIST Watch whether the schedule creates a hidden pressure point; that detail may become the next meaningful NFL storyline if the trend continues.",
+      "updated_at": "2026-12-30 09:22:01 PM ET",
+      "content": "NFL REPORT | 2026-12-30 SNAPSHOT The NFL slate currently shows 0 final, 0 live, and 0 upcoming games. FINAL SCORES No final scores were available during this report window. LIVE No live games were available during this report window. UPCOMING No upcoming games were available during this report window. This report is an automated summary intended to support, not replace, human sports journalism. Generated: 2026-12-30 09:22:01 PM ET HEADLINE NFL Schedule Quiet After Draft Weekend WHY IT MATTERS This NFL matchup matters because the schedule can create pressure before the first whistle or first pitch. The key is whether recent form, rest, and matchup style point in the same direction. WATCH LIST Watch whether the schedule creates a hidden pressure point; that detail may become the next meaningful NFL storyline if the trend continues.",
       "editorial_brain_version": "sports-editorial-brain-v3",
       "advanced": {
         "title": "NFL ADVANCED REPORT | 2026-12-30",
         "source_file": "nfl_advanced_report.txt",
-        "updated_at": "2026-12-30 04:52:14 PM ET",
+        "updated_at": "2026-12-30 09:22:03 PM ET",
         "sections": {
           "headline": [
             "The NFL board is best framed through EPA, passing efficiency, rushing efficiency, and draft-position leverage as team-building signals sharpen."
@@ -223,39 +223,38 @@
       ]
     },
     "soccer": {
-      "title": "Passo Fundo-Caxias Do Sul Sets Up Next Soccer Read",
+      "title": "Soccer Schedule Dates Start to Land",
       "source_file": "soccer_report.txt",
-      "updated_at": "2026-12-30 04:52:13 PM ET",
-      "content": "SOCCER REPORT | 2026-12-30 SNAPSHOT The soccer slate currently shows 22 final, 3 live, and 10 upcoming matches. FINAL SCORES - Coventry City 1, Brentford 3. - Crystal Palace 0, AFC Bournemouth 2. - Fulham 1, Arsenal 2. - Manchester United 2, Sunderland 0. - Newcastle United 2, Nottingham Forest 2. - Aberdeen 1, Motherwell 1. - Dundee United 1, Celtic 2. - Hibernian 1, St Mirren 0. - Kilmarnock 2, Falkirk 1. - Rangers 3, Dundee 0. LIVE - Liverpool 3, Aston Villa 2 - 72'. - Chelsea 3, Ipswich Town 0 - 80'. - Alverca 1, Estoril 1 - 78'. UPCOMING - Democrata SL at América Mineiro - Scheduled. - CRAC at Uberlândia - Scheduled. - Ceilândia at Anápolis - TBD. - Passo Fundo at Caxias do Sul - Scheduled. - SE Gama at Goiatuba EC - Scheduled. - São Luiz-RS at Ypiranga - Scheduled. - Campinense PB at ABC - Scheduled. - Guarany SE at ASA - Scheduled. - Palmeira at Treze - Scheduled. - Saprissa at Cartaginés - Scheduled. This report is an automated summary intended to support, not replace, human sports journalism. Generated: 2026-12-30 04:52:13 PM ET HEADLINE Passo Fundo-Caxias Do Sul Sets Up Next Soccer Read WHY IT MATTERS This Soccer matchup matters because the schedule can create pressure before the first whistle or first pitch. The key is whether recent form, rest, and matchup style point in the same direction. WATCH LIST Watch how late-match control holds under pressure; that detail may become the next meaningful Soccer storyline if the trend continues.",
+      "updated_at": "2026-12-30 09:22:03 PM ET",
+      "content": "SOCCER REPORT | 2026-12-30 SNAPSHOT The soccer slate currently shows 32 final, 1 live, and 2 upcoming matches. FINAL SCORES - Coventry City 1, Brentford 3. - Crystal Palace 0, AFC Bournemouth 2. - Fulham 1, Arsenal 2. - Manchester United 2, Sunderland 0. - Newcastle United 2, Nottingham Forest 2. - Aston Villa 2, Liverpool 5. - Ipswich Town 0, Chelsea 4. - Aberdeen 1, Motherwell 1. - Dundee United 1, Celtic 2. - Hibernian 1, St Mirren 0. LIVE - Saprissa 0, Cartaginés 0 - 20'. UPCOMING - Democrata SL at América Mineiro - Scheduled. - Ceilândia at Anápolis - Scheduled. This report is an automated summary intended to support, not replace, human sports journalism. Generated: 2026-12-30 09:22:03 PM ET HEADLINE Soccer Board Turns on Results and Matchups WHY IT MATTERS This Soccer matchup matters because the schedule can create pressure before the first whistle or first pitch. The key is whether recent form, rest, and matchup style point in the same direction. WATCH LIST Watch whether squad rotation changes the match rhythm; that detail may become the next meaningful Soccer storyline if the trend continues.",
       "editorial_brain_version": "sports-editorial-brain-v3",
       "key": "soccer",
-      "headline": "Passo Fundo-Caxias Do Sul Sets Up Next Soccer Read",
+      "headline": "Soccer Schedule Dates Start to Land",
       "key_data": [
         "League: Soccer",
-        "Teams: Rangers, Passo Fundo, Caxias do Sul",
         "Score / status: Final",
         "Game time / date: 2026-12-30",
-        "Players / people: Passo Fundo, Caxias Do Sul, Sets Up Next, Soccer Read",
+        "Players / people: Soccer Schedule Dates, Coventry City, Crystal Palace, Manchester United",
         "Source: soccer_report.txt"
       ],
       "why_it_matters": [
-        "The verified Passo Fundo result provides current performance and competition context for the next matchup."
+        "The verified Soccer Schedule Dates result provides current performance and competition context for the next matchup."
       ],
       "what_to_watch": [
-        "Watch the cited source for the next confirmed Passo Fundo development and documented competitive consequence."
+        "Watch the cited source for the next confirmed Soccer Schedule Dates development and documented competitive consequence."
       ]
     },
     "betting_odds": {
       "title": "BETTING ODDS REPORT | 2026-12-30",
       "source_file": "betting_odds_report.txt",
-      "updated_at": "2026-12-30 04:52:14 PM ET",
-      "content": "BETTING ODDS REPORT | 2026-12-30\n\nAcross the betting landscape, attention turns to the board, where moneylines, spreads, and totals help frame the day's market outlook.\n\nGLOBAL SNAPSHOT\nLimited betting data was available during this report window.\n\nNBA\nCould not load odds: HTTP 401: {\"message\":\"API key is deactivated. This could be due to cancelation or a failed payment\",\"error_code\":\"DEACTIVATED_KEY\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#deactivated-key\"}\n\nMLB\nCould not load odds: HTTP 401: {\"message\":\"API key is deactivated. This could be due to cancelation or a failed payment\",\"error_code\":\"DEACTIVATED_KEY\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#deactivated-key\"}\n\nNHL\nCould not load odds: HTTP 401: {\"message\":\"API key is deactivated. This could be due to cancelation or a failed payment\",\"error_code\":\"DEACTIVATED_KEY\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#deactivated-key\"}\n\nNFL\nCould not load odds: HTTP 401: {\"message\":\"API key is deactivated. This could be due to cancelation or a failed payment\",\"error_code\":\"DEACTIVATED_KEY\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#deactivated-key\"}\n\nBETTING MARKET NOTE\nThis report reflects publicly available odds data at the time of generation. Lines may move and can vary across sportsbooks.\n\nThis report is an automated summary intended to support, not replace, human sports journalism.\nGenerated: 2026-12-30 04:52:14 PM ET\n\nHEADLINE\nBetting_odds Board Turns on Results and Matchups\n\nWHY IT MATTERS\nThe market note matters because it gives reporters a cleaner read on line value, not just the listed price. The useful angle is whether the number reflects real team context, injury information, rest, matchup pressure, or public perception.\n\nWATCH LIST\nWatch whether the market is reacting to confirmed information or perception; that is where the betting board can become a reporting signal instead of just a price list.",
+      "updated_at": "2026-12-30 09:22:03 PM ET",
+      "content": "BETTING ODDS REPORT | 2026-12-30\n\nAcross the betting landscape, attention turns to the board, where moneylines, spreads, and totals help frame the day's market outlook.\n\nGLOBAL SNAPSHOT\nLimited betting data was available during this report window.\n\nNBA\nCould not load odds: HTTP 401: {\"message\":\"API key is deactivated. This could be due to cancelation or a failed payment\",\"error_code\":\"DEACTIVATED_KEY\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#deactivated-key\"}\n\nMLB\nCould not load odds: HTTP 401: {\"message\":\"API key is deactivated. This could be due to cancelation or a failed payment\",\"error_code\":\"DEACTIVATED_KEY\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#deactivated-key\"}\n\nNHL\nCould not load odds: HTTP 401: {\"message\":\"API key is deactivated. This could be due to cancelation or a failed payment\",\"error_code\":\"DEACTIVATED_KEY\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#deactivated-key\"}\n\nNFL\nCould not load odds: HTTP 401: {\"message\":\"API key is deactivated. This could be due to cancelation or a failed payment\",\"error_code\":\"DEACTIVATED_KEY\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#deactivated-key\"}\n\nBETTING MARKET NOTE\nThis report reflects publicly available odds data at the time of generation. Lines may move and can vary across sportsbooks.\n\nThis report is an automated summary intended to support, not replace, human sports journalism.\nGenerated: 2026-12-30 09:22:03 PM ET\n\nHEADLINE\nBetting_odds Board Turns on Results and Matchups\n\nWHY IT MATTERS\nThe market note matters because it gives reporters a cleaner read on line value, not just the listed price. The useful angle is whether the number reflects real team context, injury information, rest, matchup pressure, or public perception.\n\nWATCH LIST\nWatch whether the market is reacting to confirmed information or perception; that is where the betting board can become a reporting signal instead of just a price list.",
       "editorial_brain_version": "sports-editorial-brain-v3"
     },
     "fantasy": {
       "title": "Fantasy Board Waits on Injury News",
       "source_file": "fantasy_report.txt",
-      "updated_at": "2026-12-30 04:52:14 PM ET",
+      "updated_at": "2026-12-30 09:22:03 PM ET",
       "content": "FANTASY REPORT | 2026-04-15 Across the fantasy landscape, usable data was unavailable during this report window. SNAPSHOT No fantasy updates were available at this time. FALLBACK NOTE Fantasy automation used a fallback report because: source script timed out after 60 seconds This report is an automated summary intended to support, not replace, human sports journalism. HEADLINE Fantasy Board Waits on Injury News",
       "editorial_brain_version": "sports-editorial-brain-v3",
       "key": "fantasy",
